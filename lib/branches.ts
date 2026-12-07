@@ -15,9 +15,9 @@ export const BRANCHES: Record<BranchId, Branch> = {
   phase4: {
     id: "phase4",
     label: "Gulzar-e-Quaid",
-    phone: "923375415777",
-    tel: "+923375415777",
-    display: "0337-5415777",
+    phone: "923275392457",
+    tel: "+923275392457",
+    display: "0327-5392457",
     lat: 33.5705,
     lng: 73.1295,
   },

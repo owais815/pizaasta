@@ -23,10 +23,10 @@ export default function Locations() {
             <h3>Gulzar-e-Quaid</h3>
             <p>Gulzar-e-Quaid Main Road, Near Caltex Petrol Pump, Gulzar-e-Quaid, Rawalpindi</p>
             <div className="location-actions">
-              <a href="tel:+923375415777" className="btn btn-outline btn-sm">
-                📞 0337-5415777
+              <a href="tel:+923275392457" className="btn btn-outline btn-sm">
+                📞 0327-5392457
               </a>
-              <a href="https://wa.me/923375415777" target="_blank" rel="noopener" className="btn btn-primary btn-sm">
+              <a href="https://wa.me/923275392457" target="_blank" rel="noopener" className="btn btn-primary btn-sm">
                 <svg className="ico-whatsapp" aria-hidden="true">
                   <use href="#icon-whatsapp" />
                 </svg>{" "}
